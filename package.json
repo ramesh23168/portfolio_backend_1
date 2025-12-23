@@ -1,0 +1,14 @@
+{
+  "name": "portfolio-website",
+  "version": "1.0.0",
+  "description": "Frontend for portfolio website (client-only)",
+  "main": "client/src/index.js",
+  "scripts": {
+    "client": "cd client && npm start",
+    "build": "cd client && npm run build",
+    "install-client": "cd client && npm install",
+    "start": "cd client && npm start"
+  },
+  "author": "Your Name",
+  "license": "MIT"
+}
